@@ -4,8 +4,8 @@ metadata:
   name: {{ .Release.Name }}-configmap-0
 data:
   myvalue: "Hello World"
-  drink: {{ .drink | default "tea" | quote }}
-  food: {{ .food | upper | quote }}
+  drink: {{ .Values.favorite.drink | default "tea" | quote }}
+  food: {{ .Values.favorite.food | upper | quote }}
 
 ---
 apiVersion: v1
