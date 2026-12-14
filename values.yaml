@@ -1,3 +1,7 @@
 game_score: "5001"
 configmap3:
   enabled: true
+
+favorite:
+  drink: coffee
+  food: pizza
