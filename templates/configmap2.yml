@@ -4,4 +4,4 @@ metadata:
   name: game-demo-2
 data:
   files: |
-{{ .Files.AsConfig "files/sample.conf"  | indent 4 }}
+{{ (.Files.Glob "files/sample.yml").AsConfig | indent 4 }}
