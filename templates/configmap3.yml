@@ -7,3 +7,13 @@ data:
   files: |
 {{ (.Files.Glob "files/sample.conf").AsConfig | indent 4 }}
 {{ end }}
+
+---
+
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: game-demo-4
+data:
+  files: |
+{{ (.Files.Glob "files/sample.conf").AsConfig | indent 4 }}
