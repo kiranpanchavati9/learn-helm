@@ -1,3 +1,4 @@
+appName: sample
 game_score: "5001"
 configmap3:
   enabled: true
@@ -12,7 +13,6 @@ pizzaToppings:
   - peppers
   - onions
   - pineapple
-
 
 job:
   enabled: true
