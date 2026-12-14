@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: game-demo-2
+data:
+  files: |
+{{ .Files.AsConfig "files/sample.yml"  | indent 4 }}
